@@ -48,10 +48,10 @@ This skill lives in a single file that the Codex agent reads at runtime. It is i
 
 ```
 genie3-skill/
-âââ SKILL.md        # Core skill instructions for the Codex agent (12 KB)
-âââ README.md       # This file
-âââ LICENSE          # GNU General Public License v2.0
-âââ .gitignore
+|--  SKILL.md        # Core skill instructions for the Codex agent (12 KB)
+|--  README.md       # This file
+|--  LICENSE          # GNU General Public License v2.0
+\--  .gitignore
 ```
 
 ### What the SKILL.md Contains
