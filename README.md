@@ -2,7 +2,7 @@
 
 A Codex skill for **gene regulatory network inference** from expression data using tree-based ensemble methods.
 
-This skill packages two complementary implementations of the same core algorithm into one cohesive agentic workflow:
+This skill has been upgraded to a multi-engine bulk RNA-seq GRN workflow with CollecTRI validation:
 
 - **GENIE3 (R/Bioconductor)** — the original R package with a C backend
 - **Arboreto (Python)** — a scalable Python framework using scikit-learn and Dask
